@@ -1,0 +1,6 @@
+<!doctype html><html><head><title>xss</title></head><body>
+<h1>XSS-POC-MMT</h1>
+<script>document.title="XSS "+document.domain;
+var d=document.createElement("div");d.id="proof";
+d.textContent="executed-on: "+document.domain;document.body.appendChild(d);</script>
+</body></html>
